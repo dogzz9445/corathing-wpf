@@ -1,5 +1,9 @@
 # Corathing <img src="docs/images/logo_256.png" alt="Corathing logo" width="32"/>
 
+> [!WARNING]
+> **이 C# (WPF) 판은 더 이상 개발하지 않습니다 (deprecated).** 새 Corathing 은 Rust + GPUI 로 다시 만들고 있습니다 ([corathing-rs](https://github.com/dogzz9445/corathing-rs)).
+> 이 저장소는 원래 [dogzz9445/Corathing](https://github.com/dogzz9445/Corathing) 에 있던 코드를 옮겨 온 것입니다. v0.1.0 까지의 릴리스와 태그는 원래 저장소에 그대로 있습니다.
+
 **Organize Anything with Customizable Widget Dashboards**
 
 Corathing은 위젯을 자유롭게 배치·리사이즈하여 나만의 작업 공간을 꾸밀 수 있는 Windows 데스크탑 애플리케이션입니다. WPF(.NET 10) 기반이며, 위젯과 데이터소스를 DLL/NuGet 플러그인 형태로 동적 로드합니다.
@@ -44,8 +48,8 @@ Corathing은 위젯을 자유롭게 배치·리사이즈하여 나만의 작업 
 ### 빌드 & 실행
 
 ```bash
-git clone https://github.com/dogzz9445/Corathing.git
-cd Corathing
+git clone https://github.com/dogzz9445/corathing-wpf.git
+cd corathing-wpf
 
 dotnet restore Corathing.sln
 dotnet build Corathing.sln -c Debug
